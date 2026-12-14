@@ -252,15 +252,6 @@ export const projects = []
 
 export const awards = [
   {
-    name: "1st Place in the 2024 Master's Admission Selection Process in Computer Science",
-    issuer: "Institute of Computing, Fluminense Federal University (IC/UFF)",
-    date: "2024",
-    type: "Academic",
-    description:
-      "Ranked first in the 2024 selection process for the Master's Degree in Computer Science at IC/UFF.",
-    position: "1st Place",
-  },
-  {
     name: "Honorable Mention – Full Paper SBBD",
     issuer: "Simpósio Brasileiro de Bancos de Dados (SBBD)",
     date: "2026",
@@ -285,6 +276,15 @@ export const awards = [
     description:
       "Global internal IBM award recognizing technology solutions for real environmental challenges. Awarded to IBM Research Safer Materials Advisor, an AI assistant for identifying, tracking, and replacing hazardous chemicals such as PFAS in supply chains.",
     // position: "Award Recipient",
+  },
+  {
+    name: "1st Place in the 2024 Master's Admission Selection Process in Computer Science",
+    issuer: "Institute of Computing, Fluminense Federal University (IC/UFF)",
+    date: "2024",
+    type: "Academic",
+    description:
+      "Ranked first in the 2024 selection process for the Master's Degree in Computer Science at IC/UFF.",
+    position: "1st Place",
   },
   {
     name: "Honorable Mention – 31st Vasconcelos Torres Seminar",
@@ -322,21 +322,21 @@ export const researchOutput = [
     type: "Conference Paper",
     status: "Accepted",
     authors: [
-      "Sandro Rama Fiorini",
-      "Almed Celecia",
-      "Valesca Moura de Sousa",
-      "Raphael Melo Thiago",
-      "R. M. Couto",
-      "M. B. Rodriguez",
-      "M. Menezes",
-      "R. P. Souza",
-      "J. A. Araujo",
-      "A. A. Couto",
-      "N. S. A. Oliveira",
-      "R. O. R. Santos",
-      "I. H. F. Santos",
-      "R. Cerqueira",
-      "M. J. Lima",
+      "FIORINI, S. R.",
+      "CELECIA, A.",
+      "MOURA DE SOUSA, VALESCA",
+      "THIAGO, R. M.",
+      "COUTO, R.",
+      "RODRIGUEZ, M. B.",
+      "MENEZES, M.",
+      "SOUZA, R. P.",
+      "ARAUJO, J. A.",
+      "COUTO, A. A.",
+      "OLIVEIRA, N. S. A.",
+      "SANTOS, R. O. R.",
+      "SANTOS, I. H. F.",
+      "CERQUEIRA, R.",
+      "LIMA, M. J.",
     ],
     venue: "EAGE Digital 2027",
     location: "Online",
@@ -345,7 +345,8 @@ export const researchOutput = [
     tags: ["Agentic Workflows", "Scientific Workflows", "Basin Modeling"],
     featured: true,
     links: {
-      paper: "https://eagedigital.org/agenda/#eage-day-2027-03-16",
+      paper: "",
+      event: "https://eagedigital.org/agenda/#eage-day-2027-03-16",
       pdf: "",
       arxiv: "",
       doi: "",

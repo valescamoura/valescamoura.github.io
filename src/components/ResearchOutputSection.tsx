@@ -24,8 +24,11 @@ function sortByYearDesc(a: ResearchOutput, b: ResearchOutput) {
 }
 
 function getAvailableLinks(output: ResearchOutput) {
+  const eventLink = "event" in output.links ? output.links.event : "";
+
   return [
     { label: "Paper", href: output.links.paper, icon: FileText },
+    { label: "Event", href: eventLink, icon: ExternalLink },
     { label: "PDF", href: output.links.pdf, icon: FileText },
     { label: "arXiv", href: output.links.arxiv, icon: FileText },
     { label: "DOI", href: output.links.doi, icon: ExternalLink },
