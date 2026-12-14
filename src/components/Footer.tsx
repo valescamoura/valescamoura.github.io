@@ -16,7 +16,7 @@ export default function Footer() {
             className="text-sm text-muted-foreground text-center md:text-left"
             whileHover={{ scale: 1.01 }}
           >
-            &copy; 2025 Rishikesh S. All rights reserved.
+            &copy; 2026 Valesca Moura. All rights reserved.
           </motion.p>
           <motion.p
             className="text-sm text-muted-foreground mt-2 md:mt-0 text-center md:text-left"
@@ -36,7 +36,7 @@ export default function Footer() {
           transition={{ delay: 0.3, duration: 0.5 }}
           viewport={{ once: true }}
         >
-          Last updated: September 2026
+          Last updated: December 2026
         </motion.p>
       </div>
     </footer>

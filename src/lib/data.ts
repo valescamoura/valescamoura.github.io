@@ -5,6 +5,7 @@ export const personalInfo = {
   github: "https://github.com/valescamoura",
   linkedin: "https://linkedin.com/in/valesca-moura",
   orcid: "https://orcid.org/0000-0002-9089-8680",
+  lattes: "https://busca-cv-lattes.cnpq.br/curriculo/6599599432576746",
   googleScholar:
     "https://scholar.google.com/citations?user=mlhkgKMAAAAJ&hl=pt-BR&oi=ao",
   profilePicture: "/profile.jpeg",
@@ -251,6 +252,15 @@ export const projects = []
 
 export const awards = [
   {
+    name: "1st Place in the 2024 Master's Admission Selection Process in Computer Science",
+    issuer: "Institute of Computing, Fluminense Federal University (IC/UFF)",
+    date: "2024",
+    type: "Academic",
+    description:
+      "Ranked first in the 2024 selection process for the Master's Degree in Computer Science at IC/UFF.",
+    position: "1st Place",
+  },
+  {
     name: "Honorable Mention – Full Paper SBBD",
     issuer: "Simpósio Brasileiro de Bancos de Dados (SBBD)",
     date: "2026",
@@ -307,6 +317,43 @@ export const researchTypes = [
 // TODO: add filter by year, field and type. add some resource to show more info about the output. 
 export const researchOutput = [
   {
+    title: "AI Assistant for Basin Modeling Workflow",
+    year: "2027",
+    type: "Conference Paper",
+    status: "Accepted",
+    authors: [
+      "Sandro Rama Fiorini",
+      "Almed Celecia",
+      "Valesca Moura de Sousa",
+      "Raphael Melo Thiago",
+      "R. M. Couto",
+      "M. B. Rodriguez",
+      "M. Menezes",
+      "R. P. Souza",
+      "J. A. Araujo",
+      "A. A. Couto",
+      "N. S. A. Oliveira",
+      "R. O. R. Santos",
+      "I. H. F. Santos",
+      "R. Cerqueira",
+      "M. J. Lima",
+    ],
+    venue: "EAGE Digital 2027",
+    location: "Online",
+    description:
+      "Accepted for presentation and publication in the proceedings of EAGE Digital 2027, March 15–18, 2027.",
+    tags: ["Agentic Workflows", "Scientific Workflows", "Basin Modeling"],
+    featured: true,
+    links: {
+      paper: "https://eagedigital.org/agenda/#eage-day-2027-03-16",
+      pdf: "",
+      arxiv: "",
+      doi: "",
+      github: "",
+      bibtex: "",
+    },
+  },
+  {
     title:
       "Executando Aplicações Paralelas MPI na Nuvem com o Uso do Framework EasyGrid AMS (Running Parallel MPI Applications in the Cloud Using the EasyGrid AMS Framework)",
     year: "2023",
@@ -333,7 +380,7 @@ export const researchOutput = [
       "PROV-AGENT-LOOP: Provenance Data Management for Agentic Loop Engineering",
     year: "2026",
     type: "Conference Paper",
-    status: "Accepted",
+    status: "Published",
     authors: [
       "Valesca Moura",
       "Gabriele Padovani",
@@ -344,14 +391,16 @@ export const researchOutput = [
     venue:
       "1st International Workshop on Agentic AI for HPC (AgenticAI4HPC 2026), Supercomputing 2026",
     location: "Chicago, USA",
-    description: "",
+    description:
+      "Published in the proceedings of the first International Workshop on Agentic AI for HPC at SC26.",
     tags: ["Agentic Provenance", "Agentic Workflows", "HPC"],
     featured: true,
     links: {
-      paper: "https://ornl.github.io/events/agenticai4hpc2026/",
+      paper:
+        "https://www.computer.org/csdl/proceedings-article/sc-w/2026/122100b168/2lkuERbgyZy",
       pdf: "",
       arxiv: "",
-      doi: "",
+      doi: "https://doi.org/10.1109/SCW72768.2026.00161",
       github: "",
       bibtex: "",
     },
@@ -361,7 +410,7 @@ export const researchOutput = [
       "Instrumentation vs. Observability: Provenance Capture Trade-offs in Agentic Workflows",
     year: "2026",
     type: "Conference Paper",
-    status: "Accepted",
+    status: "Published",
     authors: [
       "Valesca Moura",
       "Amal Gueroudji",
@@ -373,16 +422,17 @@ export const researchOutput = [
       "Renan Souza",
     ],
     venue:
-      "WISDOM Workshop at the IEEE International Conference on e-Science",
+      "WISDOM Workshop at the 2026 IEEE International Conference on eScience",
     location: "Naples, Italy",
-    description: "",
+    description:
+      "Published in the 2026 IEEE International Conference on eScience proceedings, pages 928–935.",
     tags: ["Agentic Provenance", "Agentic Workflows"],
     featured: true,
     links: {
-      paper: "https://workflows.community/workshops/wisdom-2026/",
+      paper: "https://ieeexplore.ieee.org/abstract/document/11761193",
       pdf: "",
       arxiv: "",
-      doi: "",
+      doi: "https://doi.org/10.1109/eScience70237.2026.00157",
       github: "",
       bibtex: "",
     },
@@ -575,6 +625,41 @@ export const researchOutput = [
 export const talksAndPresentations = [
   {
     title:
+      "Uma Abordagem Orientada a Dados de Proveniência para Rastreabilidade de Workflows Agênticos",
+    type: "Research Talk",
+    event: "Dinizia Workshop",
+    year: "2026",
+    date: "December 18, 2026",
+    location: "Auditório V, CEFET/RJ",
+    description:
+      "Research talk on a data-oriented provenance approach for tracing agentic workflows.",
+    links: {
+      event:
+        "https://eic.cefet-rj.br/~dal/dinizia-workshop-december-18-2026/",
+      slides: "",
+      video: "",
+    },
+  },
+  {
+    title:
+      "PROV-AGENT-LOOP: Provenance Data Management for Agentic Loop Engineering",
+    type: "Conference Presentation",
+    event:
+      "AgenticAI4HPC’26: The First International Workshop on Agentic AI for HPC, SC26",
+    year: "2026",
+    date: "November 15, 2026",
+    location: "Chicago, USA",
+    description:
+      "Presentation of the published paper at the first International Workshop on Agentic AI for HPC.",
+    links: {
+      event:
+        "https://sc26.conference-program.com/presentation/?id=ws_aaihpc144&sess=sess120",
+      slides: "",
+      video: "",
+    },
+  },
+  {
+    title:
       "Uma Abordagem Orientada a Dados de Proveniência para Rastreabilidade de Workflows Agênticos (A Provenance Data-Driven Approach for Traceability of Agentic Workflows)",
     type: "Conference Presentation",
     event: "Brazilian Symposium on Databases (SBBD)",
@@ -690,14 +775,24 @@ export const talksAndPresentations = [
 
 export const academicService = [
   {
+    role: "Undergraduate Thesis Committee Member",
+    organization: "Fluminense Federal University (UFF)",
+    location: "Niterói, Brazil",
+    period: "2026",
+    description:
+      "Participated in the undergraduate thesis committee for ‘Um Servidor MCP para Consultar uma Base Fundamentada em Votos e Proposições do Congresso Nacional’.",
+    tags: ["Academic Service", "Thesis Committee", "MCP"],
+  },
+  {
     role: "Student Volunteer",
     organization:
       "Supercomputing Conference (SC) – The International Conference for High Performance Computing, Networking, Storage, and Analysis",
     location: "Atlanta, GA; St. Louis, MO; Chicago, IL",
     period: "2024, 2025, 2026",
     description:
-      "Volunteer activities supporting one of the leading international conferences in high-performance computing.",
+      "Student volunteer at SC in 2024, 2025, and 2026, including the 2026 edition in Chicago, Illinois.",
     tags: ["HPC", "Supercomputing", "Conference", "Volunteer"],
+    link: "https://sc26.supercomputing.org/",
   },
   {
     role: "Student Volunteer",
